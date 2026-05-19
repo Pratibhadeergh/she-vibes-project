@@ -56,3 +56,9 @@ button {
 button:hover {
   background: #444;
 }
+.prototype-note {
+  text-align: center;
+  margin-top: 16px;
+  color: #666;
+  font-size: 14px;
+}
